@@ -1,0 +1,146 @@
+body {
+  background-color: hsl(330, 100%, 98%);
+  font-family: 'young serif';
+}
+
+.main-container {
+  background-color: hsl(0, 0%, 100%);
+  width: 550px;
+  margin: 100px auto;
+  border-radius: 10px;
+}
+
+@media screen and (max-width: 375px) {
+  *{
+    box-sizing: border-box;
+  }
+  .main-container {
+  width: 500px;
+}
+.main-box {
+  width: 400px;
+  height: 250px;
+  padding-top: 10px;
+}
+
+.main-box > img {
+  width: 100%;
+  max-width: 450px;
+  height: 100%;
+  border-radius: 20px;
+  padding-top: 10px;
+}
+}
+
+h1 {
+  color: hsl(24, 5%, 18%);
+}
+p{
+  color: hsl(30, 10%, 34%);
+}
+strong {
+  color: hsl(24, 5%, 18%);
+}
+
+h2{
+  color: hsl(14, 45%, 36%);
+}
+
+.box-contain {
+  margin:  auto 24px;
+}
+
+.main-box {
+  width: 500px;
+  height: 300px;
+  padding-top: 10px;
+}
+
+.main-box > img {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  padding-top: 10px;
+}
+
+header > p {
+  line-height: 1.5em;
+}
+
+.section1{
+  background-color: hsl(330, 100%, 98%);
+  padding: 10px;
+  border-radius: 10px;
+}
+.section1 > h3 {
+  margin-left: 10px;
+  color: hsl(332, 51%, 32%);
+}
+
+.section1 > ul {
+  line-height: 1.3em;
+}
+
+.section1 > ul > li > p {
+  margin-left: 15px;
+}
+
+.section2 {
+  margin-top: 50px;
+  border-bottom:1px solid hsl(30, 18%, 87%) ;
+}
+
+.section2 > ul {
+  line-height: 1.3em;
+}
+
+.section2 > ul > li > p {
+  margin-left: 15px;
+}
+
+.section3 > h2 {
+  margin-top: 50px;
+}
+
+ol {
+  line-height: 1.3em;
+}
+
+.section3 {
+  border-bottom:1px solid hsl(30, 18%, 87%) ;
+}
+
+.section3 > ol > li > p {
+   margin-left: 15px;
+}
+
+.section4 {
+  margin-top: 50px;
+  padding-bottom: 20px;
+}
+
+
+table {
+  width: 90%;
+  border-collapse: collapse;
+  text-align: center;
+  margin: 20px auto;
+}
+
+th, td {
+  padding: 15px 15px;
+}
+
+th {
+  text-align: left;
+  width: 40%;
+}
+
+td {
+  text-align: right;
+}
+
+.calories, .protein, .carb {
+ border-bottom:1px solid hsl(30, 18%, 87%);
+ 
+}
